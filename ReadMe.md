@@ -2,7 +2,7 @@
 <p align="center">Full-stack developer · Laravel, .NET, Next.js</p>
 
 <p align="center">
-  <a href="https://portfolio-sage-xi-95.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://portfolio-rizki-kudeng.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=vercel&logoColor=white" /></a>
   <a href="https://instagram.com/kudeeng"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
 </p>
 
@@ -26,10 +26,5 @@ I build web apps from the database to the UI: REST APIs, admin panels, dashboard
   <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,go,nodejs,express,python&perline=8" /><br/>
   <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,tailwind,mysql,postgres,prisma&perline=8" />
 </p>
-
-### 📊 GitHub stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=RIZKI-KUDENG&hide_border=true&count_private=true&include_all_commits=true&theme=transparent" height="150" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RIZKI-KUDENG&layout=compact&hide_border=true&theme=transparent" height="150" />
 
 <p align="center"><i>Open to full-stack and backend roles. Reach me through the links above.</i></p>
